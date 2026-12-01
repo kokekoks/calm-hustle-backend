@@ -15,6 +15,7 @@ Laravel REST API with Sanctum authentication for the Calm Hustle Co. e-commerce 
   -Zabala Clark Ken
   -Gumba Cashzandra
   -Montecalvo Charm
+  -Reveche Marlon Jr.
  
 
 ## Related repository
